@@ -1,0 +1,6 @@
+{
+    "liveServer.settings.ignoreFiles": [
+        "**/todos.json",
+        ".vscode/**"
+    ]
+}
